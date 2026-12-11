@@ -1,0 +1,11 @@
+TITAN AI 7.8.0 — BUILD STATUS
+
+تم تعديل المصدر ورفع versionCode إلى 30 وversionName إلى 7.8.0.
+تم التحقق من:
+- صحة XML لملف AndroidManifest.xml.
+- توازن الأقواس في MainActivity.java (فحص نصي أولي).
+- تطابق أرقام الإصدار في إعدادات التطبيق.
+- وجود خدمة استقبال نتائج Termux واستدعاء محرك المهام المتسلسل.
+
+لم يتم إنشاء APK أو إجراء Gradle build في بيئة العمل هذه لعدم توفر Android SDK/Gradle.
+افتح المشروع في Android Studio ثم نفّذ Sync Project with Gradle Files وبعدها Build > Build APK(s).

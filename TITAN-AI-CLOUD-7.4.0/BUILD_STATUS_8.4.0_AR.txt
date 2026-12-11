@@ -1,0 +1,8 @@
+TITAN AI 8.4.0 PROJECT DOCTOR
+versionCode=35
+versionName=8.4.0
+Added Project Doctor menu with four read-only diagnostic plans.
+Added exact allowlist entries: pip check, git diff --check.
+No automatic project file edits, package installs, or deletions.
+ZIP integrity will be checked after packaging.
+APK build/device test not performed.

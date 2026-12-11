@@ -1,0 +1,9 @@
+TITAN AI 8.1.0 NEXUS WORKSPACE
+Source: updated from 8.0.0 NEXUS
+Workspace dashboard: added
+Advanced developer tools check: added
+Read-only Git status allowlist: added
+Version: 8.1.0 / versionCode 32
+ZIP integrity: pending
+Android Gradle build: NOT RUN (Android SDK/Gradle unavailable)
+Device integration test: NOT RUN

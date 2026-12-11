@@ -1,0 +1,6 @@
+TITAN AI 8.2.0 BEAST MODE
+- Source updated: YES
+- ZIP integrity test: pending
+- Android Gradle build: NOT RUN
+- Device integration test: NOT RUN
+- No root / Android sandbox bypass implemented.

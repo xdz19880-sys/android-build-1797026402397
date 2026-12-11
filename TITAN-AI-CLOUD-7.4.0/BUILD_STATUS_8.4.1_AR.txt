@@ -1,0 +1,5 @@
+TITAN AI 8.4.1 BUILD FIX
+Source project ZIP prepared.
+Fixed Java illegal escape at MainActivity.java (Termux home du regex).
+ZIP integrity: verified.
+APK: not built in this environment. Run ./gradlew assembleDebug or the included GitHub Actions workflow.

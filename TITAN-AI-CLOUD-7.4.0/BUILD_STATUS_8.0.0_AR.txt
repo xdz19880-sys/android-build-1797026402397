@@ -1,0 +1,7 @@
+TITAN AI 8.0.0 NEXUS
+Source archive: prepared
+Manifest/version metadata: updated
+Termux control additions: added
+ZIP integrity: to be checked after packaging
+Android Gradle build: NOT RUN (Android SDK/Gradle build environment unavailable)
+Device integration test: NOT RUN
